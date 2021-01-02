@@ -1,1 +1,1 @@
-Test page for triggering a wehbhook
+Test page for triggering a webhook, protected by a secret.
